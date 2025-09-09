@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtuelle Umgebungen
+.env
+.venv/
+venv/
+ENV/
+
+# Conda-Umgebung
+*.yml
+
+# MacOS
+.DS_Store
+
+# Projekt-spezifisch
+outputs/
+images/
+.env
+
+# Sonstiges
+*.log
