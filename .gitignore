@@ -18,7 +18,7 @@ ENV/
 
 # Projekt-spezifisch
 outputs/
-images/
+assets/
 .env
 
 # Sonstiges

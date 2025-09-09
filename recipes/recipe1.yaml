@@ -1,0 +1,22 @@
+products:
+  - assets/products/sloth.jpeg
+  - assets/products/croc-socks.webp
+
+models:
+  - assets/models/model1.jpeg
+  - assets/models/model2.jpeg
+
+templates:
+  - assets/templates/meme1.png
+
+hooks:
+  - "Cozy up this Fall"
+  - "End of Summer Sale"
+
+offers:
+  - "-50% Today"
+  - "Bundle & Save"
+
+ctas:
+  - "Shop Now"
+  - "Don’t Miss Out"
